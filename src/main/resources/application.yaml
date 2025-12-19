@@ -1,3 +1,16 @@
 spring:
   application:
     name: Lovable-Clone
+  datasource:
+    url: jdbc:postgresql://localhost:5432/LovableDb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+    jpa:
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
+      hibernate:
+        ddl-auto: auto
+
+server:
+  port: 9090
